@@ -8,7 +8,7 @@ gem "minitest", "< 7"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 8.0.3"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -26,7 +26,7 @@ gem "jbuilder"
 gem "bcrypt", "~> 3.1.7"
 
 # For rich text editing
-gem "action_text-trix", "~> 2.0"
+gem "action_text-trix", "~> 2.1"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]
@@ -46,7 +46,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 gem "ruby-vips", "~> 2.2", require: false
 
 group :development, :test do
